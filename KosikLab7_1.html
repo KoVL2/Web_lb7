@@ -1,0 +1,82 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Лабораторна робота 7 — Завдання 1</title>
+</head>
+<body>
+
+  <h2 ALIGN="center">1. Демонстрація всіх елементів HTML-форм</h2>
+
+  <form action="success.html" target="_blank">
+    <p>
+      <b>1. Однорядкове текстове поле (TEXT):</b><br>
+      Введіть ваше ім'я: 
+      <input type="text" name="username" value="Владислав" size="30" maxlength="40">
+    </p>
+
+    <p>
+      <b>2. Поле введення паролю (PASSWORD):</b><br>
+      Введіть пароль: 
+      <input type="password" name="userpass" size="15" maxlength="20">
+    </p>
+
+    <p>
+      <b>3. Радіокнопки (RADIO):</b><br>
+      Форма навчання:<br>
+      <input type="radio" name="form_study" value="day" checked> Денна<br>
+      <input type="radio" name="form_study" value="extramural"> Заочна
+    </p>
+
+    <p>
+      <b>4. Прапорці (CHECKBOX):</b><br>
+      Ваші професійні навички:<br>
+      <input type="checkbox" name="skill1" value="html" checked> HTML5 / CSS3<br>
+      <input type="checkbox" name="skill2" value="js" checked> JavaScript<br>
+      <input type="checkbox" name="skill3" value="cpp"> C++ / C#<br>
+      <input type="checkbox" name="skill4" value="sql"> MySQL
+    </p>
+
+    <p>
+      <b>5. Поле списку з єдиним вибором (SELECT):</b><br>
+      Спеціальність:<br>
+      <select name="specialty" size="1">
+        <option value="1">121 Інженерія програмного забезпечення</option>
+        <option value="2" selected>122 Комп'ютерні науки</option>
+        <option value="3">141 Електрична інженерія</option>
+      </select>
+    </p>
+
+    <p>
+      <b>6. Текстова область (TEXTAREA):</b><br>
+      Додаткові відомості про себе:<br>
+      <textarea name="about" rows="4" cols="50" wrap="virtual"></textarea>
+    </p>
+
+    <p>
+      <b>7. Прикріплення файла (FILE):</b><br>
+      Виберіть файл фотографії або документ: 
+      <input type="file" name="userfile" size="40">
+    </p>
+
+    <p>
+      <b>8. Кнопка з виконанням дії (BUTTON):</b><br>
+      <input type="button" value="Показати поточну дату" onclick="alert(Date());">
+    </p>
+
+    <hr>
+
+    <p ALIGN="center">
+      <input type="reset" name="reset_btn" value="Скасувати ввод">
+      <input type="submit" name="submit_btn" value="Відправити дані">
+    </p>
+  </form>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<a href="KosikLab7_2.html" title="Завдання 2">Завдання 2</a><br>
+<a href="KosikLab7_3.html" title="Завдання 3">Завдання 3</a>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Лабораторна робота №7 — Завдання 4</title>
+</head>
+<body>
+
+  <h2 align="center">Завдання №4: Форма заповнення замовлення на товар</h2>
+
+  <form action="success.html" target="_blank">
+    <table border="1" align="center" cellpadding="8" cellspacing="0" width="650">
+      <tr>
+        <th colspan="2">Оформлення замовлення</th>
+      </tr>
+      <tr>
+        <td><b>Номер банківського рахунку:</b></td>
+        <td><input type="text" name="bank_account" size="19" maxlength="19"></td>
+      </tr>
+      <tr>
+        <td><b>Особистий номер користувача (ID):</b></td>
+        <td><input type="text" name="user_id" size="20"></td>
+      </tr>
+      <tr>
+        <td valign="top"><b>Список товарів</b><br>(утримуйте Ctrl для вибору декількох)</td>
+        <td>
+          <select name="products" size="5" multiple>
+            <option value="p1" selected>Маршрутизатор Wi-Fi 6 RX9 Pro</option>
+            <option value="p2">Клавіатура механічна RGB</option>
+            <option value="p3">Навушники бездротові</option>
+            <option value="p4">Монітор 24" 75Hz Full HD</option>
+            <option value="p5">SSD накопичувач NVMe 500GB</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Вид оплати:</b></td>
+        <td>
+          <input type="radio" name="payment_type" value="cash" checked> Готівковий розрахунок<br>
+          <input type="radio" name="payment_type" value="cashless"> Безготівковий розрахунок
+        </td>
+      </tr>
+      <tr>
+        <td><b>Додаткова інформація при відповіді:</b></td>
+        <td>
+          <input type="checkbox" name="info_balance" value="yes" checked> Дані про залишки на рахунку<br>
+          <input type="checkbox" name="info_history" value="yes"> Список останніх виплат по рахунку
+        </td>
+      </tr>
+      <tr>
+        <td valign="top"><b>Довільні коментарі:</b></td>
+        <td>
+          <textarea name="comments" rows="4" cols="40">Вкажіть час доставки або особливі побажання</textarea>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Підтвердити та відправити замовлення">
+          <input type="reset" value="Очистити форму">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<a href="KosikLab7_1.html" title="Завдання 1">Завдання 1</a><br>
+<a href="KosikLab7_2.html" title="Завдання 2">Завдання 2</a>
+</body>
+</html>
